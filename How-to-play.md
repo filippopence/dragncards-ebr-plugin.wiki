@@ -17,7 +17,7 @@ At the moment there is only one efficient way to load a Ranger Deck, and it requ
 
 Alternatively, you might want to use one of the Pre-made Ranger decks from the Core Set. If you wish to do so navigate through `Menu > Load > Load prebuild decks > The Lure of the Valley > Premade Ranger Decks` and load one of the listed above.
 
-After loading a Ranger deck, the game should automatically draw 6 cards for you. If you want to mulligan, discard any number of cards and draw the same amount (drag and drop or use **Hotkeys**). Then shuffle all discarded cards back into your deck.
+After loading a Ranger deck, the game should automatically draw 6 cards for you. If you want to mulligan, discard any number of cards and draw the same amount (drag and drop or use [Hotkeys](https://github.com/filippopence/dragncards-ebr-plugin/wiki/How-to-play#hotkeys)). Then shuffle all discarded cards back into your deck.
 
 ### Elect Lead Ranger
 The Lead Ranger is automatically set to the player in the left-most seat, and it is represented with a light-blue Ranger token next to the username. I you want to change Lead Ranger, click on the logo and select any available player. 
