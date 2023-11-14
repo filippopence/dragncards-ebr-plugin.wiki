@@ -38,6 +38,9 @@ Now you should know where are we going, but let me write this down: `Menu > Load
 ### Missions
 We haven't grouped them, so if you want to load a mission card, go through `Menu > Spawn cards > From the card pool` and search for it. It will be automatically loaded in the Missions' area, but if you prefer, you can select a different one from the dropdown menu.
 
+### Maps & Reference
+For those of you who don't want to keep the map at hand or who don't want to take eyes off the screen, we've added the map card (splitted into two parts). Load them from `Menu > Load > Load prebuild decks > The Lure of the Valley > Maps & Reference`.
+
 At this point, you have performed the first 8 steps of the Game Setup at page 10 of the Rulebook. After performing 'Arrival Setup' and 'Finishing Touches' you're ready to start your day in the Valley!
 
 # Hotkeys
