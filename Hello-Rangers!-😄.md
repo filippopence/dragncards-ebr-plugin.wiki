@@ -1,5 +1,3 @@
-# Hello Rangers! 😄 
-
 This repository provides all _.json_ files to create and edit your own Earthborne Rangers plugin on [DragnCards2.0](https://www.beta.dragncards.com/lobby). You will still need the _.tsv_ file with cards info and urls. 
 
 I want to thank Chris who wrote and made available to me the _.tsv_ I'm currently using to run Earthborne Rangers. In this wiki, I'll show you how to use this plugin. 
