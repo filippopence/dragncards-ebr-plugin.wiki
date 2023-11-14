@@ -27,7 +27,7 @@ Setting a Lead Ranger, as well as for the classic game mechanics, is usefull for
 ### Load Challenge Deck
 Head over `Menu > Load > Load prebuild decks > Challenge Deck` to load it. It will be shuffled automatically.
 
-### Setup starting Location
+### Setup Location
 Navigate through `Menu > Load > Load prebuild decks > The Lure of the Valley > Location` or use the search bar to look for it. The game will automatically load the location and (based on whether it is Pivotal or not) the cards from the corresponding Set or The Valley. 
 
 You may want to load a Path set right now, so move to `Menu > Load > Load prebuild decks > The Lure of the Valley > Path Sets` and select the one you want. The Path deck will be automatically shuffled.
@@ -45,3 +45,6 @@ At this point, you have performed the first 8 steps of the Game Setup at page 10
 
 # Hotkeys
 You can check all hotkeys pressing the `<tab>` button. They're useful, so be sure to check them out.
+
+# Travel 
+When you want to travel, you only need to unload shared cards (`Menu > Unoad > Unload shared Cards`) and load a new location and path set (check **Setup Location**). 
